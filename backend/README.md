@@ -19,12 +19,14 @@ REST API for the Nova Mobile store. The backend uses Node.js, Express, and Mongo
 
    ```env
    PORT=5000
+   FRONTEND_URL=http://localhost:5173
    DB_URL=mongodb://127.0.0.1:27017/nova_mobile
    JWT_SECRET=replace_with_a_long_random_secret
    hashRounds=10
    ```
 
    `PORT` defaults to `3000` and `hashRounds` defaults to `10`. Use a strong, private `JWT_SECRET` and a secured MongoDB connection string in production. Do not commit `.env`.
+   Set `FRONTEND_URL` to the frontend origin. Multiple allowed origins can be comma-separated.
 
 3. Start the server:
 
